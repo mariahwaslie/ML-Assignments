@@ -29,6 +29,8 @@ ML-Assignments/
     └── Figure*.png
 ```
 
+The `Figure*.png` files in each assignment folder are the course's reference images of the expected output. My own results are the outputs saved in each notebook.
+
 ## Assignment Overview
 
 | Assignment | Main Topic | Description |

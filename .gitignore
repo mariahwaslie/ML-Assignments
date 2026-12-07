@@ -1,0 +1,11 @@
+# macOS and editor files
+.DS_Store
+__MACOSX/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
